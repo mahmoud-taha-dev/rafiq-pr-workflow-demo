@@ -12,7 +12,7 @@ Briefly summarize what you implemented this week.
 ### 2. Completed Tasks
 
 | Task ID | Task title | Status |
-|---|---|---|---|
+|---|---|---|
 | TASK-01 | [Title] | Completed |
 | TASK-02 | [Title] | Completed |
 
