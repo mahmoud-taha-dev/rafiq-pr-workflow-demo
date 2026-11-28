@@ -11,14 +11,15 @@ Briefly summarize what you implemented this week.
 
 ### 2. Completed Tasks
 
-| Task ID | Task title | What was implemented | Status |
+| Task ID | Task title | Status |
 |---|---|---|---|
-| TASK-01 | [Title] | [Short explanation] | Completed |
-| TASK-02 | [Title] | [Short explanation] | Completed |
+| TASK-01 | [Title] | Completed |
+| TASK-02 | [Title] | Completed |
 
 ### 3. Task Demonstrations — Jam.dev
 
 Add one Jam.dev recording for every completed task. Each recording should show the feature working, the main user flow, and relevant edge cases.
+https://chromewebstore.google.com/detail/jam/iohjgamcilhbgmhbnllfolmkmmekfmci
 
 | Task ID | Task title | Jam.dev recording |
 |---|---|---|
@@ -31,16 +32,8 @@ Add one Jam.dev recording for every completed task. Each recording should show t
 - [ ] Main user flows and relevant edge cases are demonstrated.
 - [ ] No credentials, API keys, personal data, or secrets are visible.
 
-### 4. Screenshots & UI Comparison
 
-For UI tasks, add links or images showing the implemented result. Include desktop and mobile views where applicable. If the task is based on Figma, include a comparison with the relevant design.
-
-| Task ID | Desktop screenshot | Mobile screenshot | Figma reference |
-|---|---|---|---|
-| TASK-01 | [Link/image] | [Link/image] | [Figma link] |
-| TASK-02 | [Link/image] | [Link/image] | [Figma link] |
-
-### 5. Implementation Details
+### 4. Implementation Details
 
 Describe important technical decisions and implementation details:
 - Main components, features, or utilities added.
@@ -48,7 +41,7 @@ Describe important technical decisions and implementation details:
 - Reusable components or patterns introduced.
 - Any trade-offs worth discussing.
 
-### 6. Testing & Validation
+### 5. Testing & Validation
 
 Explain how you tested the implementation. Mention any scenarios that need special attention.
 
@@ -60,7 +53,7 @@ Explain how you tested the implementation. Mention any scenarios that need speci
 - [ ] Browser console has no unexpected errors or React warnings.
 - [ ] Network tab has no unexpected failed requests.
 
-### 7. Pre-submission Checklist
+### 6. Pre-submission Checklist
 
 **Code quality**
 - [ ] Lint command passes.
