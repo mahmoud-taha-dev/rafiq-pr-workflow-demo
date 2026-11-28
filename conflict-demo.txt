@@ -1,0 +1,5 @@
+# Merge conflict exercise
+
+Deployment environment: PRODUCTION
+
+This line is intentionally changed on the incoming branch for the merge-conflict demonstration.
