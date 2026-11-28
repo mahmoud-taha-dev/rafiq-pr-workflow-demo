@@ -2,11 +2,6 @@
 
 ### 1. Submission Summary
 
-- **Week:** [Week number]
-- **Branch:** `week-[X]`
-- **Submitted by:** [Your name]
-- **Completed tasks:** [Number]
-
 Briefly summarize what you implemented this week.
 
 ### 2. Completed Tasks
