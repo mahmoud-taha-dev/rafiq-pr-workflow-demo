@@ -1,0 +1,5 @@
+# Merge conflict exercise
+
+Deployment environment: STAGING
+
+This line is intentionally changed on the base branch for the merge-conflict demonstration.
