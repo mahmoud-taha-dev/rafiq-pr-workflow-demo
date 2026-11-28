@@ -30,15 +30,3 @@ When you open a new PR **in this repository**, GitHub automatically pre-fills th
 - Review your own diff before requesting mentor review.
 - Explain incomplete work, blockers, and known issues honestly.
 
-## Important distinction: template vs. AI-generated description
-
-- **PR template (implemented here):** GitHub automatically inserts predefined sections and checklists into the description field.
-- **AI-generated PR summary:** A tool or automation reads the branch diff and drafts a change-specific summary. This requires a separate integration or workflow; it is not provided by the Markdown template itself.
-
-## Repository learning exercises
-
-1. Open a normal PR and observe how GitHub pre-fills its description.
-2. Complete the template as if you were submitting a week's work.
-3. Review the changed files and commits before requesting review.
-4. Practice identifying and resolving a merge conflict in the dedicated conflict exercise.
-
